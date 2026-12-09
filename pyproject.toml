@@ -7,7 +7,7 @@ name = "alttext-batch"
 version = "0.1.0"
 description = "Write alt text and tags for a folder of images with a local vision model."
 requires-python = ">=3.9"
-license = {text = "MIT"}
+license = {text = "The No-Selling Licence v1.0"}
 
 [project.scripts]
 alttext-batch = "alttext_batch:main"
