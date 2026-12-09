@@ -111,7 +111,8 @@ useful when a CMS reads a text file next to the image.
 python3 alttext_batch.py photos/ --out alt.csv --resume
 ```
 
-`--resume` reads the output file and skips every path already in it.
+`--resume` reads a CSV output file and skips every path already in it. It works
+with the default CSV format only, not with `--format json` or `sidecar`.
 
 **A different model:**
 
@@ -167,7 +168,7 @@ JSON:
 | `--dry-run` | off | list the work, call nothing |
 | `--max-kb N` | `4096` | skip images larger than this |
 | `--jobs N` | `1` | parallel requests |
-| `--timeout N` | model default | seconds per image |
+| `--timeout N` | `120` | seconds per image |
 | `--quiet` | off | no per-image progress |
 
 Exit codes: `0` success, `2` bad usage, missing Ollama, or missing model.
